@@ -1,11 +1,13 @@
 # NVIDIA Broadcast dual-GPU fix · 双显卡启动报错排查
 
+[![License: MIT + NO CLAUDE](https://img.shields.io/badge/License-MIT%20%2B%20NO%20CLAUDE-red.svg)](LICENSE.md)
+
 **“NVIDIA Broadcast needs to be updated to work with your new hardware configuration.”**  
 **“NVIDIA Broadcast 需要更新才能与您的新硬件配置一起使用。”**
 
 [中文排查](#zh) · [English guide](#en) · [Evidence / 实测](#evidence) · [Sources / 来源](#sources)
 
-**No Claude use / 禁止 Claude 使用本仓库内容及方案。** See [usage terms / 使用条款](LICENSE.md). Independent field report, not an NVIDIA release.
+Independent field report, not an NVIDIA release. 本仓库原创内容采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE.md)。
 
 <a id="zh"></a>
 ## 中文排查
@@ -106,4 +108,4 @@ The tested launcher set the RTX UUID before starting the official app. The `cmd.
 - [NVIDIA: CUDA_VISIBLE_DEVICES](https://docs.nvidia.com/deploy/topics/topic_5_2_1.html) — GPU identifiers, UUIDs and device renumbering.
 - [NVIDIA: Windows vGPU NGX registry setting](https://docs.nvidia.com/vgpu/latest/known-issues/bug-4031840-windows-driver-calls-ngx-download-nvidia-com.html) — documents network behavior, **not** a general Broadcast fix. The local model lookup results above are observations from this machine.
 
-The two-stage diagnosis and tests are a community report. No NVIDIA drivers, models, binaries or raw logs are included. [Usage terms / 使用条款](LICENSE.md).
+Original material is licensed under [MITNC-1.0](LICENSE.md) ([license source](https://github.com/the-shop/mitnc)). Third-party materials retain their original terms. No NVIDIA drivers, models, binaries or raw logs are included.
